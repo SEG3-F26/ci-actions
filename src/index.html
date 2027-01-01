@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAGEBLOCK — Open Online Book Library</title>
+  <link rel="stylesheet" href="../style/index.css">
+</head>
+<body>
+  <div class="ticker" role="region" aria-label="Library notice">
+    <div class="container ticker-inner">
+      <span>48,200+ OPEN-ACCESS BOOKS</span>
+      <span>DRM-FREE EPUB &amp; PDF</span>
+      <span>ZERO PAYWALLS // INSTANT DOWNLOAD</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="top">
+        <span class="brand-mark" aria-hidden="true">PB</span>
+        <span class="brand-name">PAGEBLOCK</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#collections">Collections</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#join" class="btn btn-primary btn-sm">Get library card</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">OPEN DIGITAL LIBRARY // CATALOG 2027</p>
+          <h1>READ WITHOUT GATEKEEPERS.</h1>
+          <p class="hero-lead">
+            Borrow, read in your browser, or download thousands of public domain classics,
+            technical textbooks, and open-access essays with no account lock-in.
+          </p>
+
+          <form class="search-bar" action="#catalog" method="get" role="search">
+            <label class="sr-only" for="book-search">Search books by title, author, or ISBN</label>
+            <input
+              id="book-search"
+              name="q"
+              type="search"
+              placeholder="Search title, author, or ISBN..."
+              autocomplete="off"
+            >
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+
+          <div class="topic-tags" aria-label="Popular subjects">
+            <a class="tag" href="#catalog">Computer Science</a>
+            <a class="tag" href="#catalog">Philosophy</a>
+            <a class="tag" href="#catalog">Classic Fiction</a>
+            <a class="tag" href="#catalog">Design Systems</a>
+            <a class="tag" href="#catalog">Mathematics</a>
+          </div>
+        </div>
+
+        <aside class="hero-shelf" aria-label="Staff picks on the shelf">
+          <div class="shelf-header">
+            <span class="mono">SHELF // STAFF PICKS</span>
+            <span class="badge badge-yellow">LIVE</span>
+          </div>
+
+          <div class="shelf-stack">
+            <article class="mini-book mini-book-yellow">
+              <span class="mono">QA76.7</span>
+              <h2>Structure and Interpretation of Computer Programs</h2>
+              <p>H. Abelson, G. J. Sussman</p>
+            </article>
+
+            <article class="mini-book mini-book-mint">
+              <span class="mono">PR5397</span>
+              <h2>Frankenstein; or, The Modern Prometheus</h2>
+              <p>Mary Wollstonecraft Shelley</p>
+            </article>
+
+            <article class="mini-book mini-book-orange">
+              <span class="mono">Z246</span>
+              <h2>The Elements of Typographic Style</h2>
+              <p>Open Reference Edition</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Library statistics">
+      <div class="container stats-grid">
+        <div class="stat-box stat-yellow">
+          <p class="stat-number">48,200+</p>
+          <p class="stat-label">Verified volumes</p>
+        </div>
+        <div class="stat-box stat-white">
+          <p class="stat-number">100%</p>
+          <p class="stat-label">Free and DRM-free</p>
+        </div>
+        <div class="stat-box stat-mint">
+          <p class="stat-number">142</p>
+          <p class="stat-label">Languages indexed</p>
+        </div>
+        <div class="stat-box stat-blue">
+          <p class="stat-number">0</p>
+          <p class="stat-label">Trackers or ads</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">INDEX // FEATURED TITLES</p>
+            <h2>Popular this week</h2>
+          </div>
+          <a class="btn btn-secondary" href="#join">Browse full index</a>
+        </div>
+
+        <div class="book-grid">
+          <article class="book-card">
+            <div class="book-banner banner-yellow">
+              <span class="mono">CAT-0104</span>
+              <span class="format-pill">EPUB / PDF</span>
+            </div>
+            <div class="book-body">
+              <h3>Operating Systems: Three Easy Pieces</h3>
+              <p class="book-author">Remzi &amp; Andrea Arpaci-Dusseau</p>
+              <p class="book-desc">
+                Practical walkthrough of virtualization, concurrency, and persistence for modern systems.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">680 pp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-banner banner-orange">
+              <span class="mono">CAT-0219</span>
+              <span class="format-pill">EPUB / HTML</span>
+            </div>
+            <div class="book-body">
+              <h3>Meditations</h3>
+              <p class="book-author">Marcus Aurelius</p>
+              <p class="book-desc">
+                Twelve books of personal notes on discipline, duty, and clear judgment under pressure.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">214 pp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-banner banner-mint">
+              <span class="mono">CAT-0342</span>
+              <span class="format-pill">PDF / EPUB</span>
+            </div>
+            <div class="book-body">
+              <h3>Crafting Interpreters</h3>
+              <p class="book-author">Robert Nystrom</p>
+              <p class="book-desc">
+                Build two complete programming languages from scratch with clear diagrams and source code.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">639 pp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-banner banner-blue">
+              <span class="mono">CAT-0488</span>
+              <span class="format-pill">EPUB / AUDIO</span>
+            </div>
+            <div class="book-body">
+              <h3>The Art of War</h3>
+              <p class="book-author">Sun Tzu</p>
+              <p class="book-desc">
+                Annotated translation covering planning, terrain, timing, and decisive execution.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">142 pp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-banner banner-yellow">
+              <span class="mono">CAT-0512</span>
+              <span class="format-pill">PDF / MD</span>
+            </div>
+            <div class="book-body">
+              <h3>Pro Git (2nd Edition)</h3>
+              <p class="book-author">Scott Chacon &amp; Ben Straub</p>
+              <p class="book-desc">
+                Complete reference to branching, rebasing, internals, and distributed collaboration workflows.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">512 pp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-banner banner-mint">
+              <span class="mono">CAT-0675</span>
+              <span class="format-pill">EPUB / PDF</span>
+            </div>
+            <div class="book-body">
+              <h3>Flatland: A Romance of Many Dimensions</h3>
+              <p class="book-author">Edwin A. Abbott</p>
+              <p class="book-desc">
+                A satirical mathematical novella exploring geometry, hierarchy, and higher dimensions.
+              </p>
+              <div class="book-actions">
+                <a class="btn btn-dark btn-sm" href="#join">Read now</a>
+                <span class="mono">128 pp</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="collections">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">CURATED SHELVES</p>
+            <h2>Start with a reading track</h2>
+          </div>
+        </div>
+
+        <div class="collection-list">
+          <article class="collection-row">
+            <div class="collection-index">01</div>
+            <div class="collection-info">
+              <h3>Foundations of Systems &amp; DevOps</h3>
+              <p>Linux internals, networking, CI/CD manuals, and distributed systems textbooks.</p>
+            </div>
+            <div class="collection-meta">
+              <span class="mono">64 TITLES</span>
+              <a class="btn btn-primary btn-sm" href="#catalog">Open shelf</a>
+            </div>
+          </article>
+
+          <article class="collection-row">
+            <div class="collection-index">02</div>
+            <div class="collection-info">
+              <h3>Public Domain Science Fiction</h3>
+              <p>Early speculative classics from Mary Shelley, H. G. Wells, and Jules Verne.</p>
+            </div>
+            <div class="collection-meta">
+              <span class="mono">118 TITLES</span>
+              <a class="btn btn-primary btn-sm" href="#catalog">Open shelf</a>
+            </div>
+          </article>
+
+          <article class="collection-row">
+            <div class="collection-index">03</div>
+            <div class="collection-info">
+              <h3>Short Essays for One Commute</h3>
+              <p>Under-60-minute monographs on logic, rhetoric, craft, and history.</p>
+            </div>
+            <div class="collection-meta">
+              <span class="mono">92 TITLES</span>
+              <a class="btn btn-primary btn-sm" href="#catalog">Open shelf</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="cta-box" id="join">
+          <div class="cta-grid">
+            <div>
+              <p class="eyebrow">FREE DIGITAL CARD</p>
+              <h2>Keep your shelf synced across devices.</h2>
+              <p class="cta-copy">
+                Download immediately without signing up, or claim a free library card to save
+                bookmarks, reading progress, and weekly new-arrival digests.
+              </p>
+
+              <ol class="steps-list">
+                <li><strong>01.</strong> Pick any open-access title from the catalog.</li>
+                <li><strong>02.</strong> Read directly in the browser or export EPUB/PDF.</li>
+                <li><strong>03.</strong> Own your highlights with plain Markdown export.</li>
+              </ol>
+            </div>
+
+            <form class="card-form" action="#top" method="get">
+              <h3>Claim your card</h3>
+              <label for="reader-email">Email address</label>
+              <input
+                id="reader-email"
+                name="email"
+                type="email"
+                placeholder="reader@example.com"
+                required
+              >
+
+              <label for="reader-topic">Primary interest</label>
+              <select id="reader-topic" name="topic">
+                <option value="cs">Computer Science &amp; Engineering</option>
+                <option value="literature">Classic Literature</option>
+                <option value="philosophy">Philosophy &amp; History</option>
+                <option value="design">Design &amp; Typography</option>
+              </select>
+
+              <button type="submit" class="btn btn-dark btn-full">Issue free card</button>
+              <p class="form-note">No spam. Unsubscribe in one click.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-name">PAGEBLOCK</p>
+        <p class="footer-copy">
+          An open, distraction-free digital library built for fast reading and permanent access.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <p class="mono">LIBRARY</p>
+        <a href="#catalog">Catalog</a>
+        <a href="#collections">Collections</a>
+        <a href="#how-it-works">How it works</a>
+      </div>
+
+      <div class="footer-links">
+        <p class="mono">STANDARDS</p>
+        <a href="#top">Open License Policy</a>
+        <a href="#top">Accessibility Statement</a>
+        <a href="#top">Public API</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span class="mono">PAGEBLOCK OPEN LIBRARY // 2027</span>
+      <span class="mono">ALL PUBLIC DOMAIN &amp; CC-LICENSED WORKS</span>
+    </div>
+  </footer>
+</body>
+</html>
