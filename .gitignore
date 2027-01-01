@@ -1,6 +1,4 @@
 node_modules/
-pnpm-workspace.yaml
 .DS_Store
-pnpm-lock.yaml
 .parcel-cache/
 dist/

@@ -2,29 +2,38 @@ name: CI_MAIN
 
 on:
   pull_request:
-      branches:
-        - main
+    branches:
+      - main
 
 jobs:
   build_lint_job:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo
-        run: actions/checkout@v7
+        uses: actions/checkout@v4
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.31.0
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
       - name: Install Dependencies
-        run: npm ci
+        run: pnpm install --frozen-lockfile
       - name: Build Website and Lint HTML/CSS
         run: |
-          npx parcel build "src/index.html" --dist-dir "dist" --public-url "/""
-          npx htmlhint "src/*.html"
-          npx stylelint "style/*.css"
+          pnpm exec parcel build "src/index.html" --dist-dir "dist" --public-url "/"
+          pnpm exec htmlhint "src/*.html"
+          pnpm exec stylelint "style/*.css"
 
   build_image_job:
     runs-on: ubuntu-latest
     needs: build_lint_job
     steps:
       - name: Checkout Repo
-        run: actions/checkout@v7
+        uses: actions/checkout@v4
       - name: Build Docker Image
         run: |
           docker image build --no-cache -t "ukasha167/ci-test:v01" .
