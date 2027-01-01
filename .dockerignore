@@ -1,7 +1,6 @@
+node_modules
+dist
+.parcel-cache
 .git
-node_modules/
-pnpm-workspace.yaml
+.github
 .DS_Store
-pnpm-lock.yaml
-.parcel-cache/
-dist/
